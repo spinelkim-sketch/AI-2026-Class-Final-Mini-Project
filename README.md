@@ -223,11 +223,9 @@ documents are copyrighted, so this repository contains links only
 
 ## Acknowledgements
 
-Built with assistance from Claude (Anthropic) for code and documentation. The
-legal design, the choice of sources and the evaluation questions are the author's
-responsibility.
+Built with assistance from Claude (Anthropic) for some code and documentation. The legal design, the choice of sources and the evaluation questions are the author's
+responsibility. The raw data and processed data is too large to upload, but consult the author at hyein.kim@sofia.edu for more information. 
 
 ## License
 
-To be chosen. MIT is a common, permissive choice for code. It would not cover the
-law text or the OECD documents, which are not included in this repository.
+MIT holds permissive choice for code. The law text or the OECD documents are open to public use. 
